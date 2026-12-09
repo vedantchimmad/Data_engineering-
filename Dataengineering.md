@@ -7,7 +7,8 @@ A **Data Engineer** is a person who collects, cleans, transforms, and stores dat
 
 A Data Engineer makes raw data clean, organized, and ready to use.
 
-Data Engineers build data pipelines that move data from different sources into databases, data warehouses, and data lakes.
+### 🎯 Example
+When a customer places an order on an e-commerce website, a Data Engineer helps collect that order data, process it, and store it in a database so the business can analyze sales and customer behavior.
 
 ---
 
