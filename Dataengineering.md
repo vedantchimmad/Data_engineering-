@@ -11,7 +11,14 @@ A Data Engineer makes raw data clean, organized, and ready to use.
 When a customer places an order on an e-commerce website, a Data Engineer helps collect that order data, process it, and store it in a database so the business can analyze sales and customer behavior.
 
 ---
-
+### 🛠️ Common Tools
+- 🐍 Python
+- 🗄️ SQL
+- ⚡ PySpark
+- ☁️ AWS / Azure
+- 🔄 Apache Airflow
+- 🏢 Snowflake
+---  
 ## 🎯 2. Why is Data Engineering Important?
 
 Organizations generate huge amounts of data every day.
