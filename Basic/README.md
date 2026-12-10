@@ -180,36 +180,7 @@
 
 ---
 
-# ⭐ 11. Most Important Terms for Data Engineering Beginners
 
-Start by understanding these 20 terms:
-
-1. 📊 Data
-2. 📥 Data Ingestion
-3. 🔄 ETL
-4. 🔄 ELT
-5. 🗄️ Database
-6. 🏢 Data Warehouse
-7. 🏞️ Data Lake
-8. ⚙️ Data Pipeline
-9. 📈 Incremental Loading
-10. 🔍 CDC
-11. 📂 Batch Processing
-12. ⚡ Stream Processing
-13. 📐 Data Modeling
-14. ⭐ Star Schema
-15. 🔑 Primary Key
-16. 🔗 Foreign Key
-17. ⚡ Apache Spark
-18. 🐍 PySpark
-19. ⏰ Apache Airflow
-20. ☁️ Cloud Computing
-
----
-
-# 🎯 12. Learning Goal
-
-By understanding these terminologies, you will be able to:
 
 - Understand Data Engineering concepts.
 - Read technical documentation.
